@@ -115,7 +115,7 @@ const portfolioData = {
       image: "DSA_Tracker.jpg",
       technologies: ["ReactJS", "Bootstrap", "LocalBase"],
       liveDemo: null,
-      sourceCode: "https://github.com/disha9353",
+      sourceCode: "https://github.com/disha9353/DSA_Tracker",
       featured: true,
       category: "Frontend"
     },
@@ -266,7 +266,6 @@ const portfolioData = {
       issuer: "NPTEL",
       date: "Jul-Oct 2024",
       credentialId: "NPTEL-EH-2024",
-      verificationUrl: "https://nptel.ac.in/courses/106/105/106105190/",
       icon: "fas fa-shield-alt",
       skills: ["Cybersecurity", "Ethical Hacking", "Network Security"],
       certificateLink: "Ethical_Hacking_NPTEL.jpg"
@@ -277,7 +276,6 @@ const portfolioData = {
       issuer: "NPTEL",
       date: "Jan-Apr 2025",
       credentialId: "NPTEL-JAVA-2025",
-      verificationUrl: "https://nptel.ac.in/courses/106/105/106105151/",
       icon: "fab fa-java",
       skills: ["Java", "Object-Oriented Programming", "Data Structures"],
       certificateLink: "Programming_in_Java_NPTEL.jpg"
@@ -288,7 +286,6 @@ const portfolioData = {
       issuer: "Udemy",
       date: "Oct-Dec 2024",
       credentialId: "UDEMY-JAVA-2024",
-      verificationUrl: "https://www.udemy.com/course/java-the-complete-java-developer-course/",
       icon: "fab fa-java",
       skills: ["Java Programming", "Spring Framework", "Web Development"],
       certificateLink: "Java_Udemy.jpg"
@@ -299,7 +296,6 @@ const portfolioData = {
       issuer: "Great Learning Academy",
       date: "2024",
       credentialId: "GLA-JAVA-2024",
-      verificationUrl: "https://www.mygreatlearning.com/academy/learn-for-free/courses/java-programming",
       icon: "fab fa-java",
       skills: ["Java Fundamentals", "Programming Concepts"],
       certificateLink: "Java_Great_Learning.jpg"
@@ -310,13 +306,22 @@ const portfolioData = {
       issuer: "LinkedIn Learning",
       date: "2024",
       credentialId: "LI-AI-2024",
-      verificationUrl: "https://www.linkedin.com/learning/generative-ai-foundations",
       icon: "fas fa-robot",
       skills: ["Artificial Intelligence", "Machine Learning", "Generative AI"],
       certificateLink: "Gen_AI_Linkden.jpg"
     },
     {
       id: 6,
+      title: "AWS Academy Graduate - AWS Academy Cloud Architecting",
+      issuer: "AWS Academy",
+      date: "2025",
+      credentialId: "AWS-Academy-2025",
+      icon: "fab fa-aws", // Updated to the correct Font Awesome icon class
+      skills: ["AWS Cloud", "Cloud Computing Concepts"],
+      certificateLink: "aws_cert_collage_horizontal.jpg"
+    },
+    {
+      id: 7,
       title: "AI for Students: Build Your Own Generative AI Model",
       issuer: "Workshop by AI expert Mr. Abhinav Devaguptapu",
       date: "2024",
